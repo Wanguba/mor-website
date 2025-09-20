@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services - Mor Events</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f3e8ff;
+      text-align: center;
+    }
+
+    nav {
+      background: purple;
+      padding: 1rem;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: #ffd700; }
+
+    header {
+      background: purple;
+      color: white;
+      padding: 1.5rem;
+      position: relative;
+    }
+
+    header img {
+      position: absolute;
+      left: 20px;
+      top: 10px;
+      height: 60px;
+    }
+
+    h2 {
+      margin-top: 2rem;
+      color: purple;
+    }
+
+    .price-note {
+      font-size: 0.9rem;
+      color: #444;
+      margin: 0.5rem 0 1rem;
+      font-style: italic;
+    }
+
+    .gallery {
+      max-width: 1000px;
+      margin: 1.5rem auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      padding: 0 1rem;
+    }
+
+    .gallery-item {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      overflow: hidden;
+      transition: transform 0.3s;
+      padding-bottom: 1rem;
+    }
+
+    .gallery-item:hover {
+      transform: scale(1.05);
+      background: #e6ccff;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .gallery-item h3 {
+      margin: 0.5rem;
+      color: purple;
+    }
+
+    .gallery-item p {
+      margin: 0.3rem 0;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .gallery-item a {
+      display: inline-block;
+      margin-top: 0.5rem;
+      padding: 10px 15px;
+      background: purple;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .gallery-item a:hover { background: #a64ca6; }
+
+    footer {
+      background: purple;
+      color: white;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+
+    footer a {
+      color: #ffd700;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="aboutus.html">About Us</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>
+
+  <!-- Header -->
+  <header>
+    <img src="../images/logo.jpg" alt="Mor Events Logo">
+    <h1>Our Services</h1>
+  </header>
+
+  <!-- Tents Section -->
+  <h2>Tents</h2>
+  <p class="price-note">Note: Tent prices are exclusive of decoration and chairs.</p>
+  <section class="gallery">
+    <div class="gallery-item">
+      <img src="../images/tent1.jpg" alt="A-Frame Tent">
+      <h3>A-Frame Tent</h3>
+      <p>Ksh 15,000</p>
+      <a href="booking.html">Book Now</a>
+    </div>
+    <div class="gallery-item">
+      <img src="../images/tent2.jpg" alt="B-Line Tent">
+      <h3>B-Line Tent</h3>
+      <p>Ksh 12,000</p>
+      <a href="booking.html">Book Now</a>
+    </div>
+    <div class="gallery-item">
+      <img src="../images/tent3.jpg" alt="Canopy Tent">
+      <h3>Canopy Tent</h3>
+      <p>Ksh 10,000</p>
+      <a href="booking.html">Book Now</a>
+    </div>
+  </section>
+
+  <!-- Castles Section -->
+  <h2>Bouncing Castles</h2>
+  <section class="gallery">
+    <div class="gallery-item">
+      <img src="../images/tent4.jpg" alt="Castle 1">
+      <h3>Fun Castle</h3>
+      <p>Ksh 8,000</p>
+      <a href="booking.html">Book Now</a>
+    </div>
+    <div class="gallery-item">
+      <img src="../images/tent5.jpg" alt="Castle 2">
+      <h3>Adventure Castle</h3>
+      <p>Ksh 9,500</p>
+      <a href="booking.html">Book Now</a>
+    </div>
+  </section>
+
+  <!-- Mascots Section -->
+  <h2>Mascots</h2>
+  <section class="gallery">
+    <div class="gallery-item">
+      <img src="../images/tent6.jpg" alt="Mascot 1">
+      <h3>Happy Mascot</h3>
+      <p>Ksh 5,000</p>
+      <a href="booking.html">Book Now</a>
+    </div>
+    <div class="gallery-item">
+      <img src="../images/tent7.jpg" alt="Mascot 2">
+      <h3>Cartoon Mascot</h3>
+      <p>Ksh 6,000</p>
+      <a href="booking.html">Book Now</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Follow us on:</p>
+    <a href="https://wa.me/254722846255" target="_blank">WhatsApp</a>
+    <a href="https://www.instagram.com/mor.events_?igsh=c2FtbzNoN3ZpZmx0&utm_source=qr" target="_blank">Instagram</a>
+    <a href="https://facebook.com/" target="_blank">Facebook</a>
+  </footer>
+</body>
+</html>
+
+
+

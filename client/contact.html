@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Mor Events</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f3e8ff; /* light pastel purple */
+      text-align: center;
+    }
+
+    /* Navigation Bar */
+    nav {
+      background: purple;
+      padding: 1rem;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    header {
+      background: purple;
+      color: white;
+      padding: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    header img {
+      position: absolute;
+      left: 20px;
+      top: 10px;
+      height: 60px;
+      width: auto;
+    }
+
+    /* Contact Form Styling */
+    .contact-section {
+      max-width: 600px;
+      margin: 2rem auto;
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      text-align: left;
+    }
+
+    .contact-section h2 {
+      text-align: center;
+      margin-bottom: 1rem;
+      color: purple;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    label {
+      margin: 10px 0 5px;
+      font-weight: bold;
+      color: purple;
+    }
+
+    input, textarea {
+      padding: 10px;
+      border: 2px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+      outline: none;
+      transition: border 0.3s, background 0.3s;
+    }
+
+    input:focus, textarea:focus {
+      border-color: purple;
+      background: #f9f0ff;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    button {
+      margin-top: 1rem;
+      padding: 12px;
+      background: purple;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #a64ca6;
+    }
+
+    .back-home {
+      display: block;
+      margin-top: 1.5rem;
+      text-align: center;
+    }
+
+    .back-home a {
+      text-decoration: none;
+      color: purple;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .back-home a:hover {
+      color: #a64ca6;
+    }
+
+    footer {
+      background: purple;
+      color: white;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+
+    footer a {
+      color: #ffd700;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="aboutus.html">About Us</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>
+
+  <!-- Header -->
+  <header>
+    <img src="../images/logo.jpg" alt="Mor Events Logo">
+    <div>
+      <h1>Contact Mor Events</h1>
+      <p>We’d love to hear from you 💬</p>
+    </div>
+  </header>
+
+  <!-- Contact Form -->
+  <section class="contact-section">
+    <h2>Get in Touch</h2>
+    <form method="POST" action="/contact">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="subject">Subject</label>
+      <input type="text" id="subject" name="subject" placeholder="Subject" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" placeholder="Write your message..." required></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <div class="back-home">
+      <a href="index.html">⬅ Go Back to Home</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Follow us on:</p>
+    <a href="https://wa.me/254722846255" target="_blank">WhatsApp</a>
+    <a href="https://www.instagram.com/mor.events_?igsh=c2FtbzNoN3ZpZmx0&utm_source=qr" target="_blank">Instagram</a>
+    <a href="https://facebook.com/" target="_blank">Facebook</a>
+  </footer>
+</body>
+</html>
+
+
